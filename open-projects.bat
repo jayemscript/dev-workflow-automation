@@ -1,7 +1,7 @@
 @echo off
 
 wt ^
-  new-tab --title "Auth Service" --suppressApplicationTitle cmd /k "cd /d C:\the-meal-guides\nestjs-authentication-service && make dev" ; ^
+  new-tab --title "Auth Service" --suppressApplicationTitle cmd /k "cd /d C:\the-meal-guides\auth-identity-service && make dev" ; ^
   new-tab --title "File Media Service" --suppressApplicationTitle cmd /k "cd /d C:\the-meal-guides\nestjs-file-media-worker && make dev" ; ^
   new-tab --title "Mailer Service" --suppressApplicationTitle cmd /k "cd /d C:\the-meal-guides\nestjs-mailer-worker && make dev" ; ^
   new-tab --title "Finance Domain Service" --suppressApplicationTitle cmd /k "cd /d C:\the-meal-guides\the-meal-guides-finance-engine && make dev" ; ^
